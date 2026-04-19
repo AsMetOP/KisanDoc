@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "110560357735",
+    "project_id": "kisandoc-81e07",
+    "storage_bucket": "kisandoc-81e07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:110560357735:android:b85cf09d8f5105665d53c2",
+        "android_client_info": {
+          "package_name": "com.example.kisandoc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoOg8WZ6r0pj-Ey_0FBDHBYpE_G1TYL-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
