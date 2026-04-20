@@ -1,5 +1,5 @@
 <div align="center">
-
+  
 <img src="https://img.shields.io/badge/🌾-KisanDoc-brightgreen?style=for-the-badge&labelColor=2d6a4f&color=52b788" alt="KisanDoc"/>
 
 # KisanDoc — AI Crop Disease Diagnosis
